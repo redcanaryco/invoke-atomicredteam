@@ -28,3 +28,7 @@ You can also trigger pre-commit hooks manually by
 ```shell
 pre-commit run --all-files
 ```
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) — protect PowerShell you distribute to customers (atomic tests vs. vendor script protection).
